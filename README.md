@@ -1,0 +1,1 @@
+Find and replace "CocosApp", "com.creativecore.cocosapp" to your own
